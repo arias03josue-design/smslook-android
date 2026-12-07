@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">SMSLook</string>
+    <string name="username">Usuario</string>
+    <string name="password">Contraseña</string>
+    <string name="login">Iniciar sesión</string>
+    <string name="search_plate">Buscar por chapa</string>
+    <string name="no_vehicles">No hay vehículos disponibles.</string>
+    <string name="no_matches">No se encontraron chapas con esa búsqueda.</string>
+    <string name="reload">Volver a cargar</string>
+    <string name="activate">Activar</string>
+    <string name="credentials_required">Ingresá tu usuario y contraseña.</string>
+    <string name="different_driver">Iniciá sesión con el chofer que activó la ruta.</string>
+    <string name="api_unavailable">No se pudo conectar con api-gps.</string>
+    <string name="location_required">Permití el acceso a la ubicación para activar la ruta.</string>
+    <string name="tracking_unavailable">No se pudo iniciar el rastreo. Revisá los permisos de ubicación.</string>
+    <string name="background_location">Ubicación en segundo plano</string>
+    <string name="background_location_option">Permitir todo el tiempo</string>
+    <string name="background_location_message">En Permisos, elegí Ubicación y luego «%1$s» para que el rastreo pueda reanudarse al reiniciar el teléfono.</string>
+    <string name="continue_label">Continuar</string>
+    <string name="skip">Omitir</string>
+    <string name="office_ready">Oficina · Receptor de SMS activo en segundo plano.</string>
+    <string name="office_permission_needed">Otorgá el permiso de SMS para recibir y reenviar los reportes de rastreo.</string>
+    <string name="enable_sms">Permitir recepción de SMS</string>
+    <string name="switch_account">Cambiar de cuenta</string>
+</resources>
